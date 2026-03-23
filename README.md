@@ -1,0 +1,2 @@
+# ideation-portal
+workshop resultante
